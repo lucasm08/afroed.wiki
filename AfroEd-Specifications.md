@@ -70,11 +70,38 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
        L'équipe AfroEd.
     ``
-   * broadcast the messages with respect to each students primary language
+   * broadcast the messages with respect to each student's primary language
    * add the scholarship to the history of sent opportunities for the students
-* provide a way for a student to opt out of broadcast messages 
-   * the students can send for example `STOP` 
+* provide a way for a student to opt-out of broadcast messages 
+   * The students can send for example `STOP` 
    * set `receive_updates=false`
+
+* On Whatsapp, leverage the chatbot feature to provide a way for students to choose if they would like to keep track of a given scholarship
+   * if `receive_updates=false` asks the students if wants to receive notification updates about the deadlines
+   * update the `receive_updates`  property accordingly
+   * if yes, ask the student to select the scholarship following a predefined template i.e `[Scholarship: ID]`
+   * once the message is received, parse it, to extract the scholarship id
+   * query the concerned student with its phone number 
+   * store the ids the scholarships_of_interest  property
+   * send a success message back to the student
+
+* According to the student fields and subjects of interest match him/her  with corresponding scholarship (Recommender system using machine learning)
+
+* Via SMS, sends weekly notifications updates to students as the deadline of the target scholarships is approaching
+   * make a request to select every active student with non-null `receive_updates`  property
+   * for each scholarship selected by a student, register a job 
+   * compute the number of days before the deadline for each scholarship
+   * if  it’s less that one week, send weekly reminders for that scholarship 
+
+
+
+
+
+
+
+
+
+
 
 
 
