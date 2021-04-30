@@ -10,7 +10,7 @@
 
 * Continuous integration and deployment with Docker and Digital Ocean
 
-* Set up a Redis[Redis](https://redis.io/) cache which of, every student in the database, keeps an history of already sent opportunities
+* Set up a [Redis](https://redis.io/) cache which of, every student in the database, keeps an history of already sent opportunities
 
 * send SMS of available scholarships (broadcast). Upon Registration:
   * register a [job](https://github.com/node-schedule/node-schedule) that triggers x day
