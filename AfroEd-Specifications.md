@@ -91,7 +91,70 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * make a request to select every active student with non-null `receive_updates`  property
    * for each scholarship selected by a student, register a job 
    * compute the number of days before the deadline for each scholarship
-   * if  it’s less that one week, send weekly reminders for that scholarship 
+   * if  it’s less that one week, send weekly reminders for that scholarship
+   * otherwise send reminders everyday
+   * provide a way for the student to stop the notification updates
+   * the content of the update should include the name of the scholarship, the deadline and a link pointing to the scholarship websites 
+
+* Implement OTP two-factor  authentication
+   * the student sends his phone number 
+   * he receives a code via SMS
+   * sends the code back 
+   * verify the code, if corrects, create his profile with a unique student ID 
+   * send him his student ID with a welcome  message
+
+* Students Registration Form
+   * Questions
+   * Send notification message only after the form has been successfully completed
+   * send him his first
+   * opportunity and some  Instruct how to interact the messaging service
+
+* Via sms, sends frequently short tips ( including links pointing to external resources) on the application process, essay writing etc.
+   * register a job that runs maybe every two days
+   * query one tips from the database that include a short description of the tip with a link to learn more
+   * provide a way for the student to stop the notification update
+
+* While waiting for our back office to be built, we can use a third party tool to provide a way for registered students to submit request 
+ for further assistance (to research)
+
+* Via sms, send a list of educational events and opportunity the students might be interested in. ( broadcast)
+   * register a job that also runs every week
+   * make a database request to get all the events (events still running)
+   * build a personalized message with the student name
+   * broadcast the events according to the location of each students
+   * the student should be able to stop receiving events broadcast
+
+* Upon registration, assign a student a unique ID 
+
+* Provide a way to register a partner
+
+* Provide a way to recommend the service to a friend (sms putting in their number with a maximum number of recommendations (could be 1) )
+  The application should support both french and english ( internationalization and localization)
+
+* Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
+* Provide way to know whether a student is going to an event or not
+   * Let’s say one week before the date of event, ask the students if  would like to participate to that event via text messages 
+   * if the students respond yes, i.e [EventID]:yes , register the student  to that event (we could improve this process much more once we 
+     have a mobile app available)
+
+* Provide a way for the student to logout completely from the service
+   * The student can send for example `LOGOUT` or `ARRET`
+   * set the student status to  inactive
+   * that means the student won’t be able to receive any of our service
+
+* Provide the student with  a help command to give instructions how  to  use the messaging service 
+   * The student can send for example `HELP`
+
+* Provide a way for a student to request is ID
+
+
+
+
+
+
+
+
+
 
 
 
