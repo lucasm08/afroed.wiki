@@ -126,8 +126,9 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
 * Provide a way to register a partner
 
-* Provide a way to recommend the service to a friend (sms putting in their number with a maximum number of recommendations (could be 1) )
-  The application should support both french and english ( internationalization and localization)
+* Provide a way to recommend the service to a friend using the chatbot feature:
+  * Ask the user if he would the recommend the product with a friends 
+  * if yes, send him a message with the link to our front page.
 
 * Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
 * Provide way to know whether a student is going to an event or not
