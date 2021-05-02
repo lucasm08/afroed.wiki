@@ -124,8 +124,6 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * broadcast the events according to the location of each students
    * the student should be able to stop receiving events broadcast
 
-* Upon registration, assign a student a unique ID 
-
 * Provide a way to register a partner
 
 * Provide a way to recommend the service to a friend (sms putting in their number with a maximum number of recommendations (could be 1) )
