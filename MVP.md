@@ -3,20 +3,30 @@
 **Release date**: mid-June
 
 ## Features
+
+### Backend
 * The repository should be a monorepo with a backend, frontend, and language config as separate projects
   * set the backend (node)
   * set up the language config 
   * set up the frontend (next)
 
-* Continuous integration and deployment with Docker and Digital Ocean
+* Migrate old code to new monorepo.
 
-* Set up a [Redis](https://redis.io/) cache which of, every student in the database, keeps an history of already sent opportunities
+* Setup Continuous integration and deployment with Docker and Digital Ocean
 
-* send SMS of available scholarships (broadcast). Upon Registration:
-  * register a [job](https://github.com/node-schedule/node-schedule) that triggers x day
+* Setup internationalization with i18
+
+* Setup Development and Production environment.
+
+* Set up a [Redis](https://redis.io/) cache which, for every student in the database, keeps a history of already sent opportunities
+
+* Setup Email Integration with SendGrid
+
+* Send SMS of available scholarships (broadcast). Upon Registration:
+  * register a [job](https://github.com/node-schedule/node-schedule) that triggers every x period
   * select every opportunity in the database
   * select every student in the database
-  * for each student, go through the entire list of opportunities, check if each opportunity has already been sent using cache system, if not send the opportunity
+  * for each student, go through the entire list of opportunities, check if each opportunity is valid and hasn't already been sent using the cache system, and send the opportunity
 
   * build a personalized message according to the following templates
     ```code
@@ -76,7 +86,74 @@
        L'équipe AfroEd.
     ``
    * broadcast the messages with respect to each student's primary language
-   * add the scholarship to the history of sent opportunities for the students
+   * add the scholarship to the history of sent opportunities for the student (Redis cache)
+   * Add Unit tests
+
+* Implement OPT phone verification
+   * the student sends his phone number 
+   * he receives a code via SMS
+   * sends the code back 
+   * verify the code, if corrects, create his profile with a unique student ID 
+   * send him his student ID with a welcome  message containing a URL for completing the registration process
+
+* Endpoint for student registration
+   * capture student data 
+   * update student record in the BD by student ID
+   * send WhatsApp confirmation message with the first opportunity
+
+* Endpoint for sending email via the about us page
+   * capture data 
+   * send email
+
+* Add GET Endpoint for querying a single opportunity
+   
+* Provide an npm script the add new students to the database 
+
+### Frontend
+
+* Add internationalization with i18
+
+* Frontpage
+   * Provide a form the trigger opt phone verification
+   * responsiveness
+   * Redirects to registration page after successful phone verification
+
+* Registration Page 
+   * Provide a form for students to complete their registration to the service
+     * First Name
+     * Last Name
+     * Whatsapp phone number, if different during otp phone verification
+     * Email
+     * Gender
+     * High School Name
+     * Academic Year
+     * Subjects of interests
+     * Term and Conditions agreement (Because we are using analytics to track user data)
+   * Upon registration sends a WhatsApp confirmation message
+   * responsiveness
+
+* Responsive Success Page after registration
+
+* About Us and Contact page page
+   * Provide a form for students to reach us out via email for potential inquiries or feedback
+     * Name
+     * Email
+     * Message
+   * responsiveness
+
+* Add google analytics to track users data (Very important)
+
+* Responsive opportunity details page 
+
+* Responsive Loading page transition
+
+
+
+
+
+
+
+
 
 
 
