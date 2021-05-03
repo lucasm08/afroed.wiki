@@ -45,7 +45,10 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 * According to the student interest, send personalized SMS/Whatsapp of available scholarships (broadcast). Upon Registration:
   * register a job that triggers x day
   * for every student pick a  targeted opportunity from the database according to an interest matching algorithm
-  * build a personalized message with the student name:
+  * build a personalized message with the student name.
+  * broadcast the messages with respect to each student's primary language
+  * add the scholarship to the history of sent opportunities for the students
+* Templates:
 
     ```code
        Template 1: Scholarships
@@ -103,8 +106,6 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
        L'équipe AfroEd.
     ``
-   * broadcast the messages with respect to each student's primary language
-   * add the scholarship to the history of sent opportunities for the students
 
 
 #### b.Events
