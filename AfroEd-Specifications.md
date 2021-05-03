@@ -10,6 +10,23 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 [Desktop](https://www.figma.com/file/6Lrl48ho0brUDp0qdNgDwk/AfroEd-Project-(Brainstorming-UI-Style-Guide)?node-id=9897%3A0)
 
 ## Features Description
+
+### Registration
+
+* Implement OTP two-factor  authentication
+   * the student sends his phone number 
+   * he receives a code via SMS
+   * sends the code back 
+   * verify the code, if corrects, create his profile with a unique student ID 
+   * send him his student ID with a welcome  message
+
+* Students Registration Form
+   * Questions
+   * Send notification message only after the form has been successfully completed
+   * send him his first
+   * opportunity and some  Instruct how to interact the messaging service
+
+
 * According to the student interest, send personalized SMS of available scholarships (broadcast). Upon Registration:
   * register a job that triggers x day
   * for every student pick a  targeted opportunity from the database according to an interest matching algorithm
@@ -95,19 +112,6 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * otherwise send reminders everyday
    * provide a way for the student to stop the notification updates
    * the content of the update should include the name of the scholarship, the deadline and a link pointing to the scholarship websites 
-
-* Implement OTP two-factor  authentication
-   * the student sends his phone number 
-   * he receives a code via SMS
-   * sends the code back 
-   * verify the code, if corrects, create his profile with a unique student ID 
-   * send him his student ID with a welcome  message
-
-* Students Registration Form
-   * Questions
-   * Send notification message only after the form has been successfully completed
-   * send him his first
-   * opportunity and some  Instruct how to interact the messaging service
 
 * Via sms, sends frequently short tips ( including links pointing to external resources) on the application process, essay writing etc.
    * register a job that runs maybe every two days
