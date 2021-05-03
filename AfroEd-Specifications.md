@@ -26,8 +26,18 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * send him his first
    * opportunity and some  Instruct how to interact the messaging service
 
+* Provide a way to recommend the service to a friend using the chatbot feature:
+  * Ask the user if he would recommend the product to a friends 
+  * if yes, send him a message with the link to our front page.
 
-* According to the student interest, send personalized SMS of available scholarships (broadcast). Upon Registration:
+* Provide a way to register a partner
+
+* Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
+
+
+### Messaging service
+
+* According to the student interest, send personalized SMS/Whatsapp of available scholarships (broadcast). Upon Registration:
   * register a job that triggers x day
   * for every student pick a  targeted opportunity from the database according to an interest matching algorithm
   * build a personalized message with the student name
@@ -128,22 +138,16 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * broadcast the events according to the location of each students
    * the student should be able to stop receiving events broadcast
 
-* Provide a way to register a partner
 
-* Provide a way to recommend the service to a friend using the chatbot feature:
-  * Ask the user if he would the recommend the product with a friends 
-  * if yes, send him a message with the link to our front page.
-
-* Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
-* Provide way to know whether a student is going to an event or not
-   * Let’s say one week before the date of event, ask the students if  would like to participate to that event via text messages 
+* Provide a way to know whether a student is going to an event or not
+   * Let’s say one week before the date of the event, ask the students if  would like to participate to that event via text messages 
    * if the students respond yes, i.e [EventID]:yes , register the student  to that event (we could improve this process much more once we 
      have a mobile app available)
 
-* Provide a way for the student to logout completely from the service
+* Provide a way for the student to log out completely from the service
    * The student can send for example `LOGOUT` or `ARRET`
    * set the student status to  inactive
-   * that means the student won’t be able to receive any of our service
+   * that means the student won’t be able to receive any of our services
 
 * Provide the student with  a help command to give instructions how  to  use the messaging service 
    * The student can send for example `HELP`
