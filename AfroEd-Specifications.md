@@ -109,7 +109,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
 #### b.Events
 
-* Via SMS, send a list of educational events and opportunity the students might be interested in. ( broadcast)
+* Via SMS, send a list of educational events students might be interested in. (broadcast)
    * register a job that also runs every week
    * make a database request to get all the events (events still running)
    * build a personalized message with the student name
