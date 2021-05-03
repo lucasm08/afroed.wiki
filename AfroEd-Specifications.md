@@ -38,7 +38,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
 ### 2. Broadcasting service
 
-#### Scholarships
+#### a.Scholarships
 
 * According to the student fields and subjects of interest match him/her  with corresponding scholarship (Recommender system using machine learning)
 
@@ -107,7 +107,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * add the scholarship to the history of sent opportunities for the students
 
 
-#### Events
+#### b.Events
 
 * Via SMS, send a list of educational events and opportunity the students might be interested in. ( broadcast)
    * register a job that also runs every week
@@ -116,14 +116,14 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * broadcast the events according to the location of each student
    * the student should be able to stop receiving events broadcast
 
-#### Short Tips
+#### c.Short Tips
 
 * Via SMS, sends frequently short tips ( including links pointing to external resources) on the application process, essay writing etc.
    * register a job that runs maybe every two days
    * query one tips from the database that includes a short description of the tip with a link to learn more
    * provide a way for the student to stop the notification update
 
-#### Opting out of the Broadcast
+#### d.Opting out of the Broadcast
 
 * provide a way for a student to opt-out of broadcast messages 
    * The students can send for example `STOP` 
@@ -159,7 +159,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
      have a mobile app available)
 
 
-### 4. User Feedback & Account Management 
+### 5. User Feedback & Account Management 
 
 * Provide a way for a student to request his ID
 
