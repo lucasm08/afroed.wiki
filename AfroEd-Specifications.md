@@ -11,7 +11,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
 ## Features Description
 
-### Registration
+### 1. Registration
 
 * Implement OTP two-factor  authentication
    * the student sends his phone number 
@@ -35,7 +35,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 * Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
 
 
-### Messaging service
+### 2. Messaging service
 
 * According to the student interest, send personalized SMS/Whatsapp of available scholarships (broadcast). Upon Registration:
   * register a job that triggers x day
