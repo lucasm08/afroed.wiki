@@ -24,7 +24,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * Questions
    * Send notification message only after the form has been successfully completed
    * send him his first
-   * opportunity and some  Instruct how to interact the messaging service
+   * opportunity and some Instruct how to interact with the messaging service
 
 * Provide a way to recommend the service to a friend using the chatbot feature:
   * Ask the user if he would recommend the product to a friends 
@@ -35,7 +35,12 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 * Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
 
 
-### 2. Messaging service
+
+### 2. Broadcasting service
+
+#### Scholarships
+
+* According to the student fields and subjects of interest match him/her  with corresponding scholarship (Recommender system using machine learning)
 
 * According to the student interest, send personalized SMS/Whatsapp of available scholarships (broadcast). Upon Registration:
   * register a job that triggers x day
@@ -100,9 +105,32 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
     ``
    * broadcast the messages with respect to each student's primary language
    * add the scholarship to the history of sent opportunities for the students
+
+
+#### Events
+
+* Via SMS, send a list of educational events and opportunity the students might be interested in. ( broadcast)
+   * register a job that also runs every week
+   * make a database request to get all the events (events still running)
+   * build a personalized message with the student name
+   * broadcast the events according to the location of each student
+   * the student should be able to stop receiving events broadcast
+
+#### Short Tips
+
+* Via SMS, sends frequently short tips ( including links pointing to external resources) on the application process, essay writing etc.
+   * register a job that runs maybe every two days
+   * query one tips from the database that includes a short description of the tip with a link to learn more
+   * provide a way for the student to stop the notification update
+
+#### Opting out of the Broadcast
+
 * provide a way for a student to opt-out of broadcast messages 
    * The students can send for example `STOP` 
    * set `receive_updates=false`
+
+
+### 3. ChatBot Feature
 
 * On Whatsapp, leverage the chatbot feature to provide a way for students to choose if they would like to keep track of a given scholarship
    * if `receive_updates=false` asks the students if wants to receive notification updates about the deadlines
@@ -113,47 +141,39 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * store the ids the scholarships_of_interest  property
    * send a success message back to the student
 
-* According to the student fields and subjects of interest match him/her  with corresponding scholarship (Recommender system using machine learning)
 
-* Via SMS, sends weekly notifications updates to students as the deadline of the target scholarships is approaching
+### 4. Reminder Feature
+
+* Via SMS/Whatsapp, sends weekly notifications updates to students as the deadline of the target scholarships is approaching
    * make a request to select every active student with non-null `receive_updates`  property
    * for each scholarship selected by a student, register a job 
    * compute the number of days before the deadline for each scholarship
-   * if  it’s less that one week, send weekly reminders for that scholarship
-   * otherwise send reminders everyday
+   * if  it’s less than one week, send weekly reminders for that scholarship
+   * otherwise send reminders every day
    * provide a way for the student to stop the notification updates
-   * the content of the update should include the name of the scholarship, the deadline and a link pointing to the scholarship websites 
-
-* Via sms, sends frequently short tips ( including links pointing to external resources) on the application process, essay writing etc.
-   * register a job that runs maybe every two days
-   * query one tips from the database that include a short description of the tip with a link to learn more
-   * provide a way for the student to stop the notification update
-
-* While waiting for our back office to be built, we can use a third party tool to provide a way for registered students to submit request 
- for further assistance (to research)
-
-* Via sms, send a list of educational events and opportunity the students might be interested in. ( broadcast)
-   * register a job that also runs every week
-   * make a database request to get all the events (events still running)
-   * build a personalized message with the student name
-   * broadcast the events according to the location of each students
-   * the student should be able to stop receiving events broadcast
-
+   * the content of the update should include the name of the scholarship, the deadline, and a link pointing to the scholarship websites 
 
 * Provide a way to know whether a student is going to an event or not
-   * Let’s say one week before the date of the event, ask the students if  would like to participate to that event via text messages 
-   * if the students respond yes, i.e [EventID]:yes , register the student  to that event (we could improve this process much more once we 
+   * Let’s say one week before the date of the event, ask the students if  would like to participate in that event via text messages 
+   * if the students respond yes, i.e [EventID]:yes, register the student  to that event (we could improve this process much more once we 
      have a mobile app available)
+
+
+### 4. User Feedback & Account Management 
+
+* Provide a way for a student to request his ID
+
+* Provide the student with  a help command to give instructions on how to use the messaging service 
+   * The student can send for example `HELP`
+
+* While waiting for our back office to be built, we can use a third-party tool to provide a way for registered students to submit a request 
+ for further assistance (to research)
 
 * Provide a way for the student to log out completely from the service
    * The student can send for example `LOGOUT` or `ARRET`
    * set the student status to  inactive
    * that means the student won’t be able to receive any of our services
 
-* Provide the student with  a help command to give instructions how  to  use the messaging service 
-   * The student can send for example `HELP`
-
-* Provide a way for a student to request is ID
 
 
 
