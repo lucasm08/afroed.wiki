@@ -175,6 +175,8 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
    * set the student status to  inactive
    * that means the student won’t be able to receive any of our services
 
+* For the chatbot feature set a default message for un recognized messages
+
 
 
 
