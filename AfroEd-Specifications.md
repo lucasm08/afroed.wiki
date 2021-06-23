@@ -14,21 +14,31 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 ### 1. Registration
 
 * Implement OTP two-factor  authentication
-   * the student sends his phone number 
+   * the student sends his *name* and phone number 
    * he receives a code via SMS
 
 ![Example](https://www.cm.com/cdn/web/otp-sms.svg)
+
 ```
 French Version:
+(Platform) Votre mot de passe à usage unique (OTP) a été envoyé sur votre numéro de téléphone. Veuillez le renseigner ci-dessous. 
+(SMS) Votre code d'enregistrement OTP est ______. Veuillez utiliser ce code pour valider votre enregistrement.
 
 English Version:
+(Platform) Your One Time Password (OTP) has been sent to your phone number. Please enter the OTP code below.
+(SMS) Your OTP registration password is ______. Please use this code to validate your login. 
+
 ```
    * sends the code back 
    * verify the code, if correct, create his profile with a unique student ID 
    * send him his student ID with a welcome  message
+
 ```
 French Version:
+
+
 English Version:
+
 ```
 
 * Students Registration Form
