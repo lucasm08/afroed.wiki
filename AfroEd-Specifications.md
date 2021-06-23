@@ -21,12 +21,16 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
 ```
 French Version:
-(Platform) Votre mot de passe à usage unique (OTP) a été envoyé sur votre numéro de téléphone. Veuillez le renseigner ci-dessous. 
-(SMS) Votre code d'enregistrement OTP est ______. Veuillez utiliser ce code pour valider votre enregistrement.
+(Platform) Votre mot de passe à usage unique (OTP) a été envoyé
+sur votre numéro de téléphone. Veuillez le renseigner ci-dessous. 
+(SMS) Votre code d'enregistrement OTP est ______. Veuillez utiliser 
+ce code pour valider votre enregistrement.
 
 English Version:
-(Platform) Your One Time Password (OTP) has been sent to your phone number. Please enter the OTP code below.
-(SMS) Your OTP registration password is ______. Please use this code to validate your login. 
+(Platform) Your One Time Password (OTP) has been sent to your phone
+number. Please enter the OTP code below.
+(SMS) Your OTP registration password is ______. Please use this code
+to validate your login. 
 
 ```
    * sends the code back 
