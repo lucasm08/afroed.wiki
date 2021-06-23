@@ -16,14 +16,19 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 * Implement OTP two-factor  authentication
    * the student sends his phone number 
    * he receives a code via SMS
+
+![Example](https://www.cm.com/cdn/web/otp-sms.svg)
 ```
-Hello
+French Version:
+
+English Version:
 ```
    * sends the code back 
    * verify the code, if correct, create his profile with a unique student ID 
    * send him his student ID with a welcome  message
 ```
-Hello
+French Version:
+English Version:
 ```
 
 * Students Registration Form
