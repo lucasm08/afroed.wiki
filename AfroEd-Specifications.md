@@ -13,7 +13,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 
 ### 1. Registration
 
-* Implement OTP two-factor  authentication
+* a.Implement OTP two-factor  authentication
    * the student sends his **name** and phone number 
    * he receives a code via SMS
 
@@ -74,19 +74,19 @@ Cheers!
 
 ```
 
-* Students Registration Form
+* b.Students Registration Form
    * Questions
    * Send notification message only after the form has been successfully completed
    * send him his first
    * opportunity and some Instruct how to interact with the messaging service
 
-* Provide a way to recommend the service to a friend using the chatbot feature:
+* c.Provide a way to recommend the service to a friend using the chatbot feature:
   * Ask the user if he would recommend the product to a friends 
   * if yes, send him a message with the link to our front page.
 
-* Provide a way to register a partner
+* d.Provide a way to register a partner
 
-* Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
+* e.Via the chatbot feature, possibility to ask the students which of our partners they are affiliated to 
 
 
 
