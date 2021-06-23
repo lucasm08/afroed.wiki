@@ -14,7 +14,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 ### 1. Registration
 
 * Implement OTP two-factor  authentication
-   * the student sends his *name* and phone number 
+   * the student sends his **name** and phone number 
    * he receives a code via SMS
 
 ![Example](https://www.cm.com/cdn/web/otp-sms.svg)
@@ -36,8 +36,37 @@ English Version:
 ```
 French Version:
 
+Salut __name__ !
+Bienvenue à bord et merci pour votre inscription !
+À partir de maintenant, vous recevrez des mises à jour 
+régulières sur les meilleurs opportunités et événements
+éducatifs du moment.
+Alors restez à l'écoute!
+
+En attendant, n'hésitez pas à nous joindre par WhatsApp
+au +225_____.
+
+Cordialement,
+~ L’Équipe AfroEd
+
 
 English Version:
+
+Hi __name__!
+Welcome on board and thanks for signing up!
+From now on, you’ll get regular updates on 
+fantastic educational opportunities/events
+you may be interested in.
+So stay tuned!
+
+In the meantime, don’t hesitate to reach 
+out to us on WhatsApp at +225_____. 
+
+Cheers!
+
+~ Team AfroEd
+
+
 
 ```
 
