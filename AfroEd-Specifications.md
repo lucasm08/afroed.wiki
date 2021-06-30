@@ -34,8 +34,9 @@ to validate your login.
 
 ```
    * sends the code back 
-   * verify the code, if correct, create his profile with a unique student ID 
-   * Send him a link to our registration form.
+   * verify the code, if correct, 
+     - Create his profile with a unique student ID 
+     - Send him a link to our registration form.
 
 ```
 French Version:
