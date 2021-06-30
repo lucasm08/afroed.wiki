@@ -14,7 +14,7 @@ https://docs.google.com/forms/d/19hbPT0iDe9FGbzUkK418qMxPS7DCqnDXYXcNWvnZ_m8/edi
 ### 1. Registration
 
 * A. Implement OTP two-factor  authentication
-   * the student sends his **name** and phone number 
+   * the student sends his phone number 
    * he receives a code via SMS
 
 ![Example](https://www.cm.com/cdn/web/otp-sms.svg)
@@ -35,7 +35,21 @@ to validate your login.
 ```
    * sends the code back 
    * verify the code, if correct, create his profile with a unique student ID 
-   * send him his student ID with a welcome  message
+   * Send him a link to our registration form.
+
+```
+French Version:
+Merci d'avoir confirmé votre numéro de téléphone. Veuillez maintenant remplir 
+le formulaire d'inscription, et ce sera tout! 
+
+
+English Version:
+Thank you for confirming your phone number. Please now complete the registration
+form, and you'll be all set!
+```
+
+   * Upon submission of the registration form (which for now only asks the student's name), 
+     send him his student ID with a welcome message.
 
 ```
 French Version:
@@ -48,7 +62,7 @@ régulières sur les meilleurs opportunités et événements
 Alors restez à l'écoute!
 
 En attendant, n'hésitez pas à nous joindre par WhatsApp
-au +225_____.
+au +1 (817) 778-4075.
 
 Cordialement,
 ~ L’Équipe AfroEd
@@ -64,7 +78,7 @@ you may be interested in.
 So stay tuned!
 
 In the meantime, don’t hesitate to reach 
-out to us on WhatsApp at +225_____. 
+out to us on WhatsApp at +1 (817) 778-4075. 
 
 Cheers!
 
